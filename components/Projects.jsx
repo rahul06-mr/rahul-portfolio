@@ -28,7 +28,7 @@ const projects = [
     description:
       "A futuristic animated portfolio built with Next.js.",
     tech: ["Next.js", "Tailwind", "Framer Motion"],
-    github: "https://github.com/yourusername/portfolio",
+    github: "https://github.com/rahul06-mr/rahul-portfolio",
   },
 ];
 
